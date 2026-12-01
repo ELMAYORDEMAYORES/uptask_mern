@@ -10,7 +10,7 @@ export const connectDB = async () => {
         console.log(colors.magenta.bold(`MongoDB Conectado en: ${url}`));
 
     } catch(error) {
-        console.error(colors.red.bold('Error al conectar a MongoDB:'));
+        console.error(colors.red.bold('Error al conectar a MongoDB:'), error);
         exit(1);
     }
 }
