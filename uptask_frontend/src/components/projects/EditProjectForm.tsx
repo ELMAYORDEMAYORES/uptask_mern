@@ -76,7 +76,7 @@ import { toast } from "react-toastify";
             <input
                 type="submit"
                 value="Guardar Cambios"
-                className=" bg-fuchsia-600 w-full p-3 text-white uppercase font-bold cursor-pointer transition-colors"
+                className=" bg-fuchsia-600 hover:bg-fuchsia-700 w-full p-3 text-white uppercase font-bold cursor-pointer transition-colors"
             ></input>
             </form>
         </div>
