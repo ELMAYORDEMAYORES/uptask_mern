@@ -11,6 +11,7 @@ const whitelist = envOrigins.length > 0 ? envOrigins : defaultOrigins;
 
 export const corsConfig: CorsOptions = {
     origin: function(origin, callback) {
+        console.log(origin)
         if(!origin || whitelist.includes(origin)) {
             callback(null, true)
         } else {

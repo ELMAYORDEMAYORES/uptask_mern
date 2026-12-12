@@ -1,5 +1,6 @@
 import type { Task } from "@/types";
 import TaskCard from "./TaskCard";
+import { statusTranslations } from "@/locales/es";
 
 type TaskListProps = {
   tasks: Task[];
@@ -25,13 +26,6 @@ const statusStyles : { [key: string]: string }= {
   completed: 'border-t-purple-500',
 }
 
-const statusTranslations : { [key: string]: string }= {
-  pending: 'Pendiente',
-  onHold: 'En Espera',
-  inProgress: 'En Progreso',
-  underReview: 'En Revisión',
-  completed: 'Completada',
-}
 
 export default function TaskList({ tasks }: TaskListProps) {
   const groupedTasks = tasks.reduce((acc, task) => {
