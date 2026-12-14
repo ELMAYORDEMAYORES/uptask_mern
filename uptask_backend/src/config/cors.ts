@@ -11,8 +11,10 @@ const whitelist = envOrigins.length > 0 ? envOrigins : defaultOrigins;
 
 export const corsConfig: CorsOptions = {
     origin: function(origin, callback) {
-        console.log(origin)
-        if(!origin || whitelist.includes(origin)) {
+        if (process.argv[2] === '--api') {
+            whitelist.push(undefined)
+        }
+        if(!origin || whitelist.includes(origin)) { 
             callback(null, true)
         } else {
             const error = new Error(`Origen no permitido por CORS: ${origin}`) as Error & { status?: number };
